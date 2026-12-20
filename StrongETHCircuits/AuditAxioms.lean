@@ -1,0 +1,16 @@
+import StrongETHCircuits
+import Solution
+
+#print axioms StrongETHCircuits.main_theorem_cz_failure
+#print axioms StrongETHCircuits.main_theorem_degeneracy_lifted
+#print axioms StrongETHCircuits.main_theorem_sdki_thermalization
+#print axioms StrongETHCircuits.DimerScars.main1_part1a_cz
+#print axioms StrongETHCircuits.DimerScars.main1_part1b_sdki
+#print axioms StrongETHCircuits.InvolutionIndex.main1_part2_involution_index_corrected
+#print axioms StrongETHCircuits.NoLocalCons.main1_part3_no_local_conservation
+#print axioms StrongETHCircuits.thm_rays_finite
+#print axioms StrongETHCircuits.thm_everyeig
+#print axioms StrongETHCircuits.thm_rank1_bound
+#print axioms StrongETHCircuits.thm_rank1_equality
+#print axioms StrongETHCircuits.thm_gap_pi_4
+#print axioms StrongETHCircuits.thm_holder_bounds
