@@ -1,0 +1,5 @@
+import ChallengeDefs
+import CliffordETH.CartierChevalley
+import CliffordETH.KickedIsingRenorm
+import CliffordETH.StabilizerDoubling
+import CliffordETH.KickedIsingThermal

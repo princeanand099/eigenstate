@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "StrongETHCircuits.main_theorem_cz_failure",
+    "StrongETHCircuits.main_theorem_degeneracy_lifted",
+    "StrongETHCircuits.main_theorem_sdki_thermalization",
+    "CliffordETH.main_nogo",
+    "CliffordETH.main_classif"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

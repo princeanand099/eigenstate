@@ -1,0 +1,11 @@
+import ChallengeDefs
+import StrongETHCircuits.DimerScarsCZ
+import StrongETHCircuits.GeneralCZScars
+import StrongETHCircuits.InvolutionIndex
+import StrongETHCircuits.NoLocalConservation
+import StrongETHCircuits.NoLocalConservationRing
+import StrongETHCircuits.PerturbationAndStrict
+import StrongETHCircuits.PinchingCliques
+import StrongETHCircuits.MagnetizationAndHolder
+import StrongETHCircuits.Rank1Certificate
+import StrongETHCircuits.GapAndHolder
