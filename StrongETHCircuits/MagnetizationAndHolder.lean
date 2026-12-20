@@ -1,0 +1,4 @@
+import StrongETHCircuits.MagnetizationAndHolder.Part01
+import StrongETHCircuits.MagnetizationAndHolder.Part02
+import StrongETHCircuits.MagnetizationAndHolder.Part03
+import StrongETHCircuits.MagnetizationAndHolder.Part04
