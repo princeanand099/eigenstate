@@ -1,0 +1,68 @@
+COMMIT=692baf85757701dfe72556ccc8f77c89d43ea37f
+TIMESTAMP=2026-12-21T05:05:49Z
+=== 0. STATEMENT LOCK ===
+comparator/StrongETHDefs.lean: OK
+comparator/CliffordETHDefs.lean: OK
+comparator/ChallengeDefs.lean: OK
+comparator/Challenge.lean: OK
+comparator.json: OK
+=== 1. LAKE BUILD ===
+⚠ [3360/3363] Built Challenge (2.6s)
+warning: comparator/Challenge.lean:11:8: declaration uses `sorry`
+warning: comparator/Challenge.lean:57:8: declaration uses `sorry`
+warning: comparator/Challenge.lean:97:8: declaration uses `sorry`
+warning: comparator/Challenge.lean:138:8: declaration uses `sorry`
+warning: comparator/Challenge.lean:178:8: declaration uses `sorry`
+✔ [3362/3363] Built Solution (2.7s)
+Build completed successfully (3363 jobs).
+LAKE_BUILD_EXIT=0
+=== 2. STATIC HYGIENE CHECK ===
+HYGIENE_CHECK_PASSED (0 forbidden constructs across 97 files)
+=== 3. AXIOM & SANITY AUDIT ===
+'StrongETHCircuits.main_theorem_cz_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrongETHCircuits.main_theorem_degeneracy_lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrongETHCircuits.main_theorem_sdki_thermalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrongETHCircuits.DimerScars.main1_part1a_cz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrongETHCircuits.DimerScars.main1_part1b_sdki' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrongETHCircuits.InvolutionIndex.main1_part2_involution_index_corrected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrongETHCircuits.NoLocalCons.main1_part3_no_local_conservation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrongETHCircuits.thm_rays_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrongETHCircuits.thm_everyeig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrongETHCircuits.thm_rank1_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrongETHCircuits.thm_rank1_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrongETHCircuits.thm_gap_pi_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrongETHCircuits.thm_holder_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliffordETH.main_nogo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliffordETH.main_classif' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliffordETH.exists_isotropic_suborbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliffordETH.bounded_anticommuting_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliffordETH.lem_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliffordETH.lem_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliffordETH.lem_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliffordETH.prop_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliffordETH.lem_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== 4. LAKE COMPARATOR (DEFAULT LEAN + NANODA) ===
+Running lake comparator with default Lean kernel + NanoDa (/home/runner/.elan/toolchains/leanprover--lean4---v4.35.0/bin/nanoda_bin)
+Resolving dependencies
+Building Challenge
+⚠ [2734/2735] Replayed Challenge
+warning: comparator/Challenge.lean:11:8: declaration uses `sorry`
+warning: comparator/Challenge.lean:57:8: declaration uses `sorry`
+warning: comparator/Challenge.lean:97:8: declaration uses `sorry`
+warning: comparator/Challenge.lean:138:8: declaration uses `sorry`
+warning: comparator/Challenge.lean:178:8: declaration uses `sorry`
+Build completed successfully (2735 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, StrongETHCircuits.main_theorem_cz_failure, StrongETHCircuits.main_theorem_degeneracy_lifted, StrongETHCircuits.main_theorem_sdki_thermalization, CliffordETH.main_nogo, CliffordETH.main_classif, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (3358 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, StrongETHCircuits.main_theorem_cz_failure, StrongETHCircuits.main_theorem_degeneracy_lifted, StrongETHCircuits.main_theorem_sdki_thermalization, CliffordETH.main_nogo, CliffordETH.main_classif, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+LAKE_COMPARATOR_EXIT=0
