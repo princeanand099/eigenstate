@@ -747,7 +747,7 @@ lemma exists_common_onb_of_commuting_unitaries
         · simp only [Fin.cons_zero, Fin.cons_succ, Fin.succ_ne_zero, ↓reduceIte]
           exact inner_eq_zero_symm.mpr
             (Submodule.mem_orthogonal_singleton_iff_inner_right.mp (hb'_mem i').2)
-        · simp only [Fin.cons_succ, Fin.cons_inj]
+        · simp only [Fin.cons_succ, Fin.succ_inj]
           exact orthonormal_iff_ite.mp hb'_on i' j'
     · intro i
       refine Fin.cases huV (fun i' => (hb'_mem i').1) i
